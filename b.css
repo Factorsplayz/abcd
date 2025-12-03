@@ -1,0 +1,9 @@
+.roll{
+    justify-content:center;
+    overflow-wrap: normal;
+  
+}
+
+body{
+     background-image:linear-gradient(to bottom right,red 20%,green 40%,blue 100%);
+}
